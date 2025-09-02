@@ -20,3 +20,6 @@ You are encouraged to develop an effective algorithm: test cases include really 
 Notes:
   0 and 1 are triangle numbers.
 */
+
+
+// Solution

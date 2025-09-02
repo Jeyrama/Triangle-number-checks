@@ -34,3 +34,5 @@ function isTriangleNumber(number) {
 
   return sum === number;
 }
+
+// or
